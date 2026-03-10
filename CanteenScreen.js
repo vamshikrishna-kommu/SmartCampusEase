@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { View, Text, FlatList, TouchableOpacity, StyleSheet, Linking, Alert } from "react-native";
 
-// Sample menu items
-const menuItems = [
+ Sample menu items
+//const menuItems = [
   { id: "1", name: "Veg Burger", price: 50 },
   { id: "2", name: "Cheese Pizza", price: 150 },
   { id: "3", name: "French Fries", price: 80 },
@@ -48,7 +48,7 @@ const CanteenScreen = () => {
       <Text style={styles.title}>Canteen Menu 🍽️</Text>
       <FlatList
         data={menuItems}
-        keyExtractor={(item) => item.id}
+        keyExtractor={(item) => item.id}    
         renderItem={({ item }) => (
           <TouchableOpacity style={styles.item} onPress={() => handleAddToCart(item.price)}>
             <Text style={styles.itemText}>{item.name} - ₹{item.price}</Text>

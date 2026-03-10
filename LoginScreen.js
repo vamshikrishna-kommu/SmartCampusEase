@@ -6,7 +6,7 @@ export default function LoginScreen({ setIsLoggedIn }) {
   const [password, setPassword] = useState("");
 
   const handleLogin = () => {
-    if (username === "admin" && password === "1234") {
+    if (username === "vamshi" && password === "0908") {
       setIsLoggedIn(true); // Change state to show HomeScreen
     } else {
       Alert.alert("Error", "Invalid username or password");
@@ -58,7 +58,7 @@ const styles = StyleSheet.create({
     width: "80%",
     height: 50,
     backgroundColor: "#0A1931",
-    color: "#fff",
+    color: "#fff", k
     paddingHorizontal: 15,
     marginBottom: 15,
     borderRadius: 10,

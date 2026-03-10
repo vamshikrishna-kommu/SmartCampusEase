@@ -6,13 +6,12 @@ import React, { useState } from "react";
 // Import Screens
 import LoginScreen from "./LoginScreen";
 import HomeScreen from "./HomeScreen";
-import CanteenScreen from "./CanteenScreen";
+import CanteenScreen from "./CanteenScreen";  
 import TransportTrackingScreen from "./TransportTrackingScreen";
 import SmartTransportParkingScreen from "./SmartTransportParkingScreen";
-import MapScreen from "./MapScreen"; 
+import MapScreen from "./MapScreen";
 
 const Stack = createStackNavigator();
-
 export default function App() {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
 
@@ -20,7 +19,7 @@ export default function App() {
     <NavigationContainer>
       <Stack.Navigator
         screenOptions={{
-          headerStyle: { backgroundColor: "#0A1931" },
+          headerStyle: { backgroundColor: "#1c3a6bff" },
           headerTintColor: "#fff",
           headerTitleStyle: { fontWeight: "bold", fontSize: 22 },
         }}
@@ -31,15 +30,15 @@ export default function App() {
           </Stack.Screen>
         ) : (
           <>
-            <Stack.Screen name="Home">
-              {(props) => <HomeScreen {...props} setIsLoggedIn={setIsLoggedIn} />}
+            <Stack.Screen name="Home">88
+              {(p rops) => <HomeScreen {...props} setIsLoggedIn={setIsLoggedIn} />}
             </Stack.Screen>
             <Stack.Screen name="Canteen" component={CanteenScreen} />
             <Stack.Screen name="TransportTracking" component={TransportTrackingScreen} />
             <Stack.Screen name="SmartTransportParking" component={SmartTransportParkingScreen} />
             <Stack.Screen name="MapScreen" component={MapScreen} />
           </>
-        )}
+        )}               
       </Stack.Navigator>
     </NavigationContainer>
   );
